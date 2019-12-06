@@ -9,15 +9,29 @@
 1. The rotation of the Robot is determined by the x axis and influences the z axis.
 1. If the rotation is to an extreme then the method using quick turn is activated, in which both of the sides of wheels are influencing the rotation.
 
-## Ball intake/eject 
-* 
-## Dashboard
-### Indicators
-* Create booleans that get converted to Strings, printed on the dashboard ( System.out.println() ) and the drive train changes those variables to indicate change.
-### Layout
+## Dashboard Indicators
+* The shuffleboard system is used.
+* A layout is dedicated to if the Secondary Controller has Drive train enabled.
+* Separate layout if the turret is enabled.
+* Layout indicating power level (High, medium, and low ).
+* Would prefer if a grid layout is used to track the curvature system navigation.
+## Layout
 * The left joystick determines the curvature system.
     * The speed is determined by the y axis.
     * The rotation is determined by the x axis.
-* The start button determines enables the robot.
-* The down D Pad on the primary controller will enable and disable the secondary controller (Kill Switch).
+* Kill Switches on primary controller to disable the secondary controller.
+    * The down D Pad.
+    * The left and right bumper. 
+    * The B Button.
 * The D Pad controls the power levels of the secondary controller.
+    * D Pad left enables low power level ( 10% ).
+    * D Pad Up enables medium power level ( 25% ).
+    * D Pad Right enables high power level ( 50% ).
+* Operational controls
+    * When enabled the the drive, the power level is default to low.
+    * The turret is enabled by the X button. 
+    * The both turret and drive are enabled by start button. 
+    * The turret and drive is disabled by kill switches. 
+* Ball intake layout
+    * Intake is used by the Left trigger.
+    * Eject is used by the Right trigger.
