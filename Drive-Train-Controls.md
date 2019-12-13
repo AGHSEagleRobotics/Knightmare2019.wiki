@@ -27,11 +27,11 @@
     * D Pad left enables low power level ( 10% ).
     * D Pad Up enables medium power level ( 25% ).
     * D Pad Right enables high power level ( 50% ).
-* Operational controls
-    * When enabled the the drive, the power level is default to low.
+* Operational controls on primary controller.
     * The turret is enabled by the X button. 
-    * The both turret and drive are enabled by start button. 
+    * The both turret and drive are enabled by start button, the drive control gets automatically put on low power mode. 
     * The turret and drive is disabled by kill switches. 
-* Ball intake layout
-    * Intake is used by the Left trigger.
-    * Eject is used by the Right trigger.
+* Projectile Mechanism layout.
+    * Firing projectiles is used by the Right trigger.
+    * Intake is used by the Y Button.
+    * Eject is used by the A Button.
