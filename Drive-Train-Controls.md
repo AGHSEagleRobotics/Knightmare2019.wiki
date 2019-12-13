@@ -8,7 +8,7 @@
 1. The speed is controlled by the y axis and influences the x axis of the Robot.
 1. The rotation of the Robot is determined by the x axis and influences the z axis.
 1. If the rotation is to an extreme then the method using quick turn is activated, in which both of the sides of wheels are influencing the rotation.
-
+1. The secondary controller controls the driving and operations of the robot for the public at reduced speed. The secondary controller can be enabled or disabled by the primary controller at any time.
 ## Dashboard Indicators
 * The shuffleboard system is used.
 * A layout is dedicated to if the Secondary Controller has Drive train enabled.
